@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=.row, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assests/style.css">
+
+</head>
+<body>
+    <a href="form.html">go to form</a>
+    <div class="container">
+        <div class="row">
+            <h1 class="change_color">welcome student</h1>
+            <p class="first_paragraph">click the button to reveal the secret message</p>
+        </div>
+    </div>
+    <div class="row">
+        <button onclick="document.getElementsByTagName('p')[0].innerText = 'This is inner text'">Inner text</button>
+    </div>
+    <br>
+    <div class="row">
+        <button onclick="document.getElementsByTagName('p')[0].innerHTML = 'JavaScript is powerful'">Inner HTML</button>
+    </div>
+    <br>
+    <div class="row">
+        <button onclick="new_plain_text()">Text Content</button>
+    </div>
+    <div class="row">
+        <button onclick="new_plain_text2()">Change Color</button>
+    </div>
+    <script src="assests/script.js"></script>
+</body>
+</html>
